@@ -1,0 +1,109 @@
+/* Universal styles */
+* {
+  padding: 0;
+  margin: 0;
+  box-sizing: border-box;
+}
+html {
+  font-size: 16px;
+}
+.center {
+  text-align: center;
+}
+.main-container{
+  max-width: 1100px;
+  margin: 0 auto; /* centers it */
+  padding: 0 1rem; /* breathing room on sides */
+}
+main{
+    padding-top: 4rem;
+}
+body{
+    background-color: rgb(253, 253, 85);
+}
+/* Banner */
+.banner {
+    width: 100%;
+    display: block;
+    text-align: center;
+    position: fixed;
+    padding: 1rem 0;
+
+}
+/* Note-Pad */
+.note-container{
+    background-color: white;
+    height: 85vh;
+    display: flex;
+    flex-direction: column;
+}
+.note{
+    display: flex;
+    flex-direction: column;
+    align-content: center;
+    justify-content: center;
+    flex-wrap: wrap;
+}
+.chain{
+    display: flex;
+    flex-direction: row;
+    gap: 0;
+    justify-content: center;
+}
+.chain li{
+    border-radius: 50%;
+    border: black solid .1rem;
+    background-color: white;
+    width: 100px;
+    height: 100px;
+}
+.overlay{
+    height: 70vh;
+    width: 70%;
+    background-color: rgb(251, 251, 70);
+    overflow: scroll;
+    
+}
+
+ul {
+    list-style-position: inside;
+
+}
+#list li {
+    width: 95%;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: .8rem;;
+}
+
+#list li p {
+  margin-left: .5rem;
+  font-size: 2.0rem;
+  font-family: "Shadows Into Light", cursive;
+  font-weight: bold;
+}
+
+.completed {
+    text-decoration: line-through;
+    color: gray;
+    opacity: 0.6;
+}
+.decisions{ 
+    display: flex;
+    gap: .5rem;
+}
+.decisions button{
+    width:2rem;
+    height: 2rem;
+    border-radius: 2rem;
+    background-color: white;
+}
+#myInput {
+    width: 50%;
+    margin: .5rem auto;
+}
+#getBtn {
+    width: 25%;
+    margin: .5rem auto;
+}
